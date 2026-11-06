@@ -19,7 +19,6 @@ keywords:
   - "version control for blog"
   - "changelog for blogs"
 hiddenInHomeList: true
-draft: false
 
 ---
 
