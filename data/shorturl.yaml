@@ -878,6 +878,11 @@
   custom: false
   title: Starting a Car With a Dead Key Fob
   content_type: til
+- content_url: /til/dollar-peso-same-symbol/
+  short_url: /75128e
+  custom: false
+  title: The US Dollar and Mexican Peso Share the $ Sign
+  content_type: til
 - content_url: /til/esp32-in-out-solder-bridge/
   short_url: /3aaef8
   custom: false
@@ -902,6 +907,11 @@
   short_url: /5b11ec
   custom: false
   title: Configuring Hugo Syntax Highlighting with Language Hints
+  content_type: til
+- content_url: /til/india-sim-swap-sms-block/
+  short_url: /f980fc
+  custom: false
+  title: New SIM in India? No SMS for 24 Hours
   content_type: til
 - content_url: /til/mac-screenshot-save-location/
   short_url: /7d4c3a

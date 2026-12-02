@@ -782,5 +782,16 @@
         "last_attempt": "2026-10-02T00:08:42.670544Z"
       }
     ]
+  },
+  "til-india-sim-swap-sms-block": {
+    "successful": [],
+    "failed": [
+      {
+        "url": "https://www.digit.in/news/telecom/new-dot-rule-for-jio-airtel-vi-to-stop-sim-swap-fraud-66045.html?utm_source=rishikeshs.com",
+        "status": "no_link_found",
+        "error": "The source document does not have a link to the target URL or domain",
+        "last_attempt": "2026-12-02T10:41:23.408150Z"
+      }
+    ]
   }
 }
