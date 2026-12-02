@@ -29,11 +29,25 @@
         {
           "name": "Colombia Supremo",
           "origin": "Colombia",
-          "process": "Medium",
-          "roast_level": "",
+          "process": "Washed",
+          "roast_level": "Medium",
           "varietal": "Excelso",
           "elevation": "1700 MASL",
           "tasting": "Sweet, Floral, Caramel"
+        }
+      ]
+    },
+    {
+      "name": "Dominican Coffee",
+      "beans": [
+        {
+          "name": "Pilot On Board",
+          "origin": "Colombia (La Cabaña, Filandia, Quindío)",
+          "process": "",
+          "roast_level": "",
+          "varietal": "",
+          "elevation": "1700 MASL",
+          "tasting": "Sweet, Molasses, Almond, Chocolate"
         }
       ]
     }
