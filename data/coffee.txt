@@ -207,3 +207,18 @@ rating:  9
 ---
 So good. Can feel the honey, chocolatey, a tinge of molasses note as well. Not sure I recognise becuase its written on the package. Overall very full good experience.
 
+---
+date:    2026-12-02
+at:      15:41
+bean:    Pilot On Board
+roaster: Dominican Coffee
+origin:  Colombia
+method:  V60
+dose:    15g
+water:   240g
+grind:   Timemore C3S 17
+temp:    92C
+brew:    2:51
+rating:  9
+---
+Very good like the earlier brew, locking this setting
