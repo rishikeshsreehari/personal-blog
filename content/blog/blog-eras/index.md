@@ -1,10 +1,10 @@
 ---
-title: 'Blog Eras'
-date: 2026-10-29
+title: 'Notes on Armenia'
+date: 2026-11-06
 excerpt: The need for a versioning system in blogs and how I built a custom approach to track and log my blog's evolution.
 draft: true
 description: The need for a versioning system in blogs and how I built a custom approach to track and log my blog's evolution.
-url: /blog-eras/
+url: /armenia-notes/
 cover:
   image: "blog-version.webp"
   alt: "blog-version.webp"
@@ -21,6 +21,56 @@ keywords:
 hiddenInHomeList: true
 
 ---
+
+I usually write these mini notes, when I travel to a new country or a place. These are just mere observations, some are rants and some facts. Feel free to correct me 
+
+
+- The [World's oldest winery](https://en.wikipedia.org/wiki/Areni-1_winery) is located in Armenia. Also, the World's [oldest shoe](https://en.wikipedia.org/wiki/Areni-1_shoe) was also discovered from the same cave.
+- Armenian's smoke a lot. This was the first thing we noticed the moment we exited the airport! You would also see so many car drivers with their hands hanging out with a lit cigrarette.
+- I didn't expect this but Armenia, especially Yervan has a lot of fancy cars! You would see people zipping in fancy german ones especially Mercedes! Lot of Teslas and chinese vehicles as well. I even saw 2 cyber trucks! Lot of fancy vintage ones as well.
+- Armenia has abundance of natural freshwater, so tap water is drinkable!
+- There are a lot of waterer fountains throught cities and even rural areas, these are called Pulpulak. It tastes so good, especially the ones in Garni!
+- I'm not sure how to fact check this, one  lady told me something fascinating: Armenians can be quite particular about the taste of their drinking water. Apparently, some people even check the water quality and taste before deciding to buy or rent an apartment
+- They drink a lot of Coffee. The coffee is similar to Turkish coffee. You can also lot of coffee vending machines throughtout the country.
+- When we first arrived we saw service fee on the bill and thought it's an optional addition and didn't tip. Apparently tipping is expected and you are expected to pay 15%, since most waiters barely make minimum wage.
+- There is a dish called Zhingyalov hats, made with 10-20 types of herbs stuffed inside bread. I'm not a great fan of it.
+- Fruits are crazy good in Armenia especially peaches, figs, pessimons, apricots, etc.
+- Apparently Armenians have weird, long noses(this article says that the mean is 58mm). Nose jobs are also very very common especially in Yerevan. You can occasionaly see folks with a nose bandage. Interesting in vernissage market you can even buy some nose sovengirs to hang your keys!
+- There is a watermelon festival
+
+- Watermelon festival
+- Katsin
+- Lavash restaurant 
+- In vino - arkuri
+- Miles everything 
+- Lemonade is fizzy cola
+- Sign boards are crossed weirdly
+- Ridiculous high speed limits in mountains 
+- Switches are reversed
+- Mer tagh ( our street) - soubeoreg
+- Photo in tombstone
+- Very proud people - even diaspora
+- Water/ele issue in dilijan
+- Live fish in aquau
+- Lake svan hanging fish
+- Dont rent in yeerevan - crazy drivers with powerful cars
+- Flowers are cheap, not exporting as much
+- No dividers
+- End of momo
+- Armenian vocabulary rich - word for internet 
+- Cross - symbol of life - 3 symbols, no crucifix, never symmetrical 
+- First wine first shoe
+- Apartment rent taste water
+- 
+
+
+
+
+
+
+
+
+
 
 2 years ago, I wrote about how I version my blog and proposed a system.
 
