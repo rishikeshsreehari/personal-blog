@@ -190,3 +190,18 @@ brew:    3:10
 rating:  5
 ---
 I dont like this
+
+---
+date:    2026-12-02
+at:      13:57
+bean:    Pilot On Board
+roaster: Dominican Coffee
+origin:  Colombia (La Cabaña, Filandia, Quindío)
+method:  V60
+dose:    15g
+water:   240g
+grind:   Timemore C3S 17
+temp:    93C
+brew:    02:50
+rating:  9
+---
