@@ -196,7 +196,7 @@ date:    2026-12-02
 at:      13:57
 bean:    Pilot On Board
 roaster: Dominican Coffee
-origin:  Colombia (La Cabaña, Filandia, Quindío)
+origin:  Colombia
 method:  V60
 dose:    15g
 water:   240g

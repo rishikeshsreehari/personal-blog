@@ -126,7 +126,9 @@
     {{- $origin := "" -}}
     {{- with .origin -}}
       {{- $o := trim . " " -}}
-      {{- $flag := index $flags (lower $o) -}}
+      {{- /* match on the country only: "Colombia (La Cabaña, Quindío)" -> "colombia" */ -}}
+      {{- $country := replaceRE "[(,].*$" "" $o | strings.TrimSpace | lower -}}
+      {{- $flag := index $flags $country | default "" -}}
       {{- $origin = cond (ne $flag "") (printf "%s %s" $flag $o) $o -}}
     {{- end -}}
     {{- $tags := slice -}}
