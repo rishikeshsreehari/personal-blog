@@ -1130,3 +1130,8 @@
   custom: false
   title: Watchlist
   content_type: watch
+- content_url: /32/
+  short_url: /32
+  custom: true
+  title: 32 Lessons from 32 Years
+  content_type: blog
