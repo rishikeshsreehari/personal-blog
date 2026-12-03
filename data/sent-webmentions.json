@@ -793,5 +793,22 @@
         "last_attempt": "2026-12-02T10:41:23.408150Z"
       }
     ]
+  },
+  "32": {
+    "successful": [],
+    "failed": [
+      {
+        "url": "https://shkspr.mobi/blog/2026/07/im-a-usb-c-maximalist/?utm_source=rishikeshs.com",
+        "status": "no_link_found",
+        "error": "The source document does not have a link to the target URL or domain",
+        "last_attempt": "2026-12-03T21:36:41.130523Z"
+      },
+      {
+        "url": "https://l.rishikeshs.com/smith-knife?utm_source=rishikeshs.com",
+        "status": "no_link_found",
+        "error": "The source document does not have a link to the target URL or domain",
+        "last_attempt": "2026-12-03T21:36:41.630027Z"
+      }
+    ]
   }
 }
