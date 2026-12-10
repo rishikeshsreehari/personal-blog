@@ -158,6 +158,11 @@
   custom: false
   title: Why I chose to be Nicheless
   content_type: blog
+- content_url: /notes-on-armenia/
+  short_url: /01abed
+  custom: false
+  title: "Notes on Armenia \U0001F1E6\U0001F1F2"
+  content_type: blog
 - content_url: /ovarian-lottery/
   short_url: /a4bbca
   custom: false

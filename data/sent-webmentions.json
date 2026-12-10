@@ -810,5 +810,22 @@
         "last_attempt": "2026-12-03T21:36:41.630027Z"
       }
     ]
+  },
+  "notes-on-armenia": {
+    "successful": [],
+    "failed": [
+      {
+        "url": "https://www.yerevan.am/en/news/howlisi-16-in-karapi-lchi-harakits-taratsk-owm-kants-kats-vi-dzmerowki-4-rd-p-arhatone/?utm_source=rishikeshs.com",
+        "status": "no_link_found",
+        "error": "The source document does not have a link to the target URL or domain",
+        "last_attempt": "2026-12-10T20:01:33.774628Z"
+      },
+      {
+        "url": "https://www.new-east-archive.org/articles/show/5321/armenian-nose-national-symbol-rhinoplasty-yerevan?utm_source=rishikeshs.com",
+        "status": "no_link_found",
+        "error": "The source document does not have a link to the target URL or domain",
+        "last_attempt": "2026-12-10T20:01:34.342988Z"
+      }
+    ]
   }
 }
